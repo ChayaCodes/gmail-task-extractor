@@ -11,16 +11,18 @@ export class GoogleCalendar implements CalendarService {
         const startDateTime = event.startDateTime.toISOString();
         const endDateTime = event.endDateTime.toISOString();
 
+        const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+
         const googleEvent = {
             summary: event.title,
             description: event.description,
             start: {
             dateTime: startDateTime,
-            timeZone: 'Asia/Jerusalem',
+            timeZone,
             },
             end: {
             dateTime: endDateTime,
-            timeZone: 'Asia/Jerusalem',
+            timeZone,
             },
             location: event.location,
         };

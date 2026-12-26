@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="An email about a design workshop beside a panel with the extracted event">
+<rect width="860" height="420" rx="14" fill="#eef2f7"/>
+<rect x="24" y="24" width="470" height="372" rx="10" fill="#fff"/>
+<text x="48" y="68" font-size="22" font-weight="700" fill="#1f2328">Design workshop next Thursday</text>
+<text x="48" y="96" font-size="14" fill="#5b6470">Elin, to the team</text>
+<g font-size="16" fill="#1f2328"><text x="48" y="144">Hi all,</text><text x="48" y="178">The design workshop is on <tspan font-weight="700">14 May</tspan>, from <tspan font-weight="700">10:00</tspan></text><text x="48" y="202">to <tspan font-weight="700">12:30</tspan>, in <tspan font-weight="700">Studio 2</tspan>. Please bring your laptop.</text><text x="48" y="236">See you there,</text><text x="48" y="260">Elin</text></g>
+<rect x="514" y="24" width="322" height="372" rx="10" fill="#fff"/>
+<text x="536" y="60" font-size="17" font-weight="700" fill="#1f2328">Events found (1)</text>
+<g font-size="13" fill="#5b6470"><text x="536" y="96">Title</text><text x="536" y="162">Starts</text><text x="690" y="162">Ends</text><text x="536" y="228">Location</text></g>
+<g fill="#fff" stroke="#c4ccd6"><rect x="536" y="104" width="278" height="36" rx="6"/><rect x="536" y="170" width="136" height="36" rx="6"/><rect x="690" y="170" width="124" height="36" rx="6"/><rect x="536" y="236" width="278" height="36" rx="6"/></g>
+<g font-size="15" fill="#1f2328"><text x="548" y="127">Design workshop</text><text x="548" y="193">14 May, 10:00</text><text x="702" y="193">12:30</text><text x="548" y="259">Studio 2</text></g>
+<rect x="536" y="322" width="176" height="44" rx="8" fill="#1a66d6"/><text x="624" y="349" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Add to calendar</text>
+<rect x="724" y="322" width="90" height="44" rx="8" fill="#fff" stroke="#c4ccd6"/><text x="769" y="349" font-size="15" fill="#1f2328" text-anchor="middle">Dismiss</text>
+</svg>

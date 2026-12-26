@@ -4,7 +4,7 @@
 
 **Gmail Event Extractor** is a Chrome extension that automatically detects events from your Gmail emails using AI and allows you to add them directly to your Google Calendar with one click. The extension provides an intelligent sidebar that analyzes email content and extracts event details like dates, times, locations, and descriptions.
 
-🌟 **Now available on Chrome Web Store:** [Install Gmail Event Extractor](https://chromewebstore.google.com/detail/gmail-event-extractor/kdekhldekjdglgcjdeplonnfdeonofho?authuser=0&hl=iw)
+🌟 **Now available on Chrome Web Store:** [Install Gmail Event Extractor](https://chromewebstore.google.com/detail/gmail-event-extractor/kdekhldekjdglgcjdeplonnfdeonofho)
 
 ---
 
@@ -25,7 +25,7 @@
 ## 🚀 Installation
 
 ### From Chrome Web Store (Recommended)
-1. Visit the [Chrome Web Store page](https://chromewebstore.google.com/detail/gmail-event-extractor/kdekhldekjdglgcjdeplonnfdeonofho?authuser=0&hl=iw)
+1. Visit the [Chrome Web Store page](https://chromewebstore.google.com/detail/gmail-event-extractor/kdekhldekjdglgcjdeplonnfdeonofho)
 2. Click "Add to Chrome"
 3. Follow the installation prompts
 
@@ -172,14 +172,14 @@ npm run test:integration  # Integration tests only
 - **Local Storage**: API keys stored securely in Chrome's local storage
 - **OAuth**: Google authentication follows OAuth 2.0 best practices
 - **Permissions**: Minimal required permissions requested
-- **No Data Collection**: Extension doesn't collect or transmit personal data
+- **AI Processing**: The text of an email is sent to the Groq API to find events in it
 - **Email Linking**: Calendar events include links to original emails for context
 
 ---
 
 ## 🧪 Testing
 
-The extension includes comprehensive testing:
+Tests run with Jest:
 
 ```bash
 # Run all tests
@@ -219,27 +219,15 @@ MIT License - see [LICENSE](LICENSE) file for details.
 ## 📞 Support
 
 - **Issues**: [GitHub Issues](https://github.com/ChayaCodes/gmail-task-extractor/issues)
-- **Chrome Web Store**: [Extension Page](https://chromewebstore.google.com/detail/gmail-event-extractor/kdekhldekjdglgcjdeplonnfdeonofho?authuser=0&hl=iw)
+- **Chrome Web Store**: [Extension Page](https://chromewebstore.google.com/detail/gmail-event-extractor/kdekhldekjdglgcjdeplonnfdeonofho)
 
 ---
 
-## 📸 Screenshots & Demo
+## The panel
 
-### 🎥 Live Demo
+![Side panel with an event found in an email](./screenshots/panel.svg)
 
-Watch the extension in action:
-
-[![Gmail Event Extractor Demo](https://img.youtube.com/vi/Oq71xuSRQhk/0.jpg)](https://www.youtube.com/watch?v=Oq71xuSRQhk)
-
-Click the image above to watch a full demonstration of the Gmail Event Extractor in use.
-
-### Gmail sidebar with detected events
-
-![Gmail Integration](./screenshots/gmail.png)
-
-### Event added to Google Calendar
-
-![Calendar Integration](./screenshots/calendar.png)
+Interface redrawn in English with a sample email.
 
 ---
 
